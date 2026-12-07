@@ -3,10 +3,10 @@
   "description": "Install RemoteDVR on the car's head unit (or a phone) over USB and grant what it needs. Runs entirely in your browser (WebUSB + ADB).",
   "apk": "RemoteDVR.apk",
   "packageName": "com.nhowka.remotedvr",
-  "versionName": "1.0.20261204.1553",
-  "versionCode": 486233,
-  "size": 20713305,
-  "sha256": "b586b4c18d8e6b8283e1d5f33e720293ad8f0717ded130223e5fa69ae4b3e618",
+  "versionName": "1.0.20261207.2334",
+  "versionCode": 491014,
+  "size": 20713541,
+  "sha256": "da9b720aabec555fae871fbd83ab077ae7b5b4d454991dc932b4e055927fd02e",
   "preInstall": [
     {
       "label": "Ask RemoteDVR on the car to release the 360 cameras (an update would otherwise leave them stuck until the car sleeps)",
